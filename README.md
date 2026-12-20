@@ -10,7 +10,7 @@ Work dashboards, live data, trackers and daily picks, for developers, designers,
 <br />
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Widgets](https://img.shields.io/badge/Widgets-48-blue?style=flat-square)
+![Widgets](https://img.shields.io/badge/Widgets-60-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-claude-widgets?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -74,15 +74,16 @@ Not sure where to start? Pick the row closest to your day.
 
 | If you are a | Start with |
 | --- | --- |
-| Developer | [Vendor Status](widgets/vendor-status.md), [GitHub Review Queue](widgets/github-review-queue.md), [Maintainer Dashboard](widgets/maintainer-dashboard.md), [npm Downloads](widgets/npm-downloads.md), [Runtime EOL](widgets/runtime-eol.md), [Hacker News Top 5](widgets/hacker-news-top.md), [Standup Draft](widgets/standup-draft.md), [New Errors](widgets/sentry-new-errors.md) |
+| Developer | [Vendor Status](widgets/vendor-status.md), [GitHub Review Queue](widgets/github-review-queue.md), [Maintainer Dashboard](widgets/maintainer-dashboard.md), [npm Downloads](widgets/npm-downloads.md), [Runtime EOL](widgets/runtime-eol.md), [Hacker News Top 5](widgets/hacker-news-top.md), [Standup Draft](widgets/standup-draft.md), [New Errors](widgets/sentry-new-errors.md), [GitHub Wrapped](widgets/github-wrapped.md), [Paper Espresso](widgets/paper-espresso.md) |
 | Designer | [Palette of the Day](widgets/palette-of-the-day.md), [Contrast Checker](widgets/contrast-checker.md), [Golden Hour](widgets/golden-hour.md), [UX Law of the Day](widgets/ux-law-of-the-day.md), [Type Scale Card](widgets/type-scale-card.md), [Figma Comments](widgets/figma-comments.md) |
-| Founder or vibe coder | [Launch Countdown](widgets/launch-countdown.md), [Star Milestone](widgets/star-milestone.md), [HN Mentions](widgets/hn-mentions.md), [App Store Rating](widgets/app-store-rating.md), [Habit Streak](widgets/habit-streak.md), [Waitlist Count](widgets/waitlist-count.md), [Ship Streak](widgets/ship-streak.md), [Competitor Changelog](widgets/competitor-changelog.md), [Today's Visitors](widgets/posthog-visitors.md) |
+| Founder or vibe coder | [Launch Countdown](widgets/launch-countdown.md), [Star Milestone](widgets/star-milestone.md), [HN Mentions](widgets/hn-mentions.md), [App Store Rating](widgets/app-store-rating.md), [Habit Streak](widgets/habit-streak.md), [Waitlist Count](widgets/waitlist-count.md), [Ship Streak](widgets/ship-streak.md), [Competitor Changelog](widgets/competitor-changelog.md), [Today's Visitors](widgets/posthog-visitors.md), [Repo Race](widgets/repo-race.md) |
 | Product manager | [Sprint Progress](widgets/sprint-progress.md), [Next Meeting](widgets/next-meeting.md), [My Linear Issues](widgets/linear-my-issues.md), [Notion Today](widgets/notion-today.md), [Team Clocks](widgets/team-clocks.md), [Inbox Triage](widgets/inbox-triage.md), [Meeting Prep](widgets/meeting-prep.md), [Feedback Themes](widgets/feedback-themes.md), [KPI Tile](widgets/kpi-tile.md), [Waiting On](widgets/waiting-on.md) |
-| Anyone | [Morning Briefing](widgets/morning-briefing.md), [Weather Now](widgets/weather-now.md), [Water Tracker](widgets/water-tracker.md), [Days Until](widgets/days-until.md), [Word of the Day](widgets/word-of-the-day.md) |
+| Athlete | [Boxing Combo of the Day](widgets/boxing-combo-of-the-day.md), [Rowing Challenge](widgets/rowing-challenge.md), [Personal Records](widgets/personal-records.md), [Supplement Tracker](widgets/supplement-tracker.md), [Training Heatmap](widgets/training-heatmap.md), [Rest Day Counter](widgets/rest-day-counter.md) |
+| Anyone | [Morning Briefing](widgets/morning-briefing.md), [Weather Now](widgets/weather-now.md), [Water Tracker](widgets/water-tracker.md), [Days Until](widgets/days-until.md), [Life in Weeks](widgets/life-in-weeks.md), [Word of the Day](widgets/word-of-the-day.md), [Digital Pet](widgets/digital-pet.md), [Pixel Plant](widgets/pixel-plant.md) |
 
 ### Browse by category
 
-[View all 48 previews](previews/gallery.png) or select a widget name for its prompt. These illustrations use sample data. Select any image to enlarge it.
+[View all 60 previews](previews/gallery.png) or select a widget name for its prompt. These illustrations use sample data. Select any image to enlarge it.
 
 <table>
   <thead>
@@ -239,6 +240,16 @@ Not sure where to start? Pick the row closest to your day.
       <td>Visitors and sign ups today against yesterday</td>
       <td>PostHog connector</td>
     </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/github-wrapped.png"><img src="previews/github-wrapped.png" width="228" alt="64 GitHub contributions from Dec 14–20, including 48 commits, 9 pull requests and 7 reviews"></a><br>
+        <strong><a href="widgets/github-wrapped.md">GitHub Wrapped</a></strong>
+        <br><br>
+      </td>
+      <td>Commits, pull requests and reviews by day</td>
+      <td>GitHub connector</td>
+    </tr>
   </tbody>
   <tbody>
     <tr>
@@ -387,6 +398,16 @@ Not sure where to start? Pick the row closest to your day.
       <td>One historical event from today's date</td>
       <td>Website: api.<wbr>wikimedia.<wbr>org</td>
     </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/repo-race.png"><img src="previews/repo-race.png" width="228" alt="Net stars from Dec 13–20, Next.js up 184 and Astro up 118"></a><br>
+        <strong><a href="widgets/repo-race.md">Repo Race</a></strong>
+        <br><br>
+      </td>
+      <td>Compare net star gains for two repos</td>
+      <td>Website: api.github.com</td>
+    </tr>
   </tbody>
   <tbody>
     <tr>
@@ -438,6 +459,16 @@ Not sure where to start? Pick the row closest to your day.
     <tr>
       <td align="center">
         <br>
+        <a href="previews/life-in-weeks.png"><img src="previews/life-in-weeks.png" width="108" alt="1,846 weeks lived, with a ring around the week of December 20–26"></a><br>
+        <strong><a href="widgets/life-in-weeks.md">Life in Weeks</a></strong>
+        <br><br>
+      </td>
+      <td>One dot per week since birth, this week highlighted</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
         <a href="previews/reading-log.png"><img src="previews/reading-log.png" width="228" alt="The Left Hand of Darkness, page 186 of 304, with 62 pages read this week"></a><br>
         <strong><a href="widgets/reading-log.md">Reading Log</a></strong>
         <br><br>
@@ -474,6 +505,94 @@ Not sure where to start? Pick the row closest to your day.
       </td>
       <td>Who owes you an answer and for how long</td>
       <td>Nothing (data stays in the widget)</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/digital-pet.png"><img src="previews/digital-pet.png" width="108" alt="Miso the gray and white kitten with Drink and Walk checked and Read still open"></a><br>
+        <strong><a href="widgets/digital-pet.md">Digital Pet</a></strong>
+        <br><br>
+      </td>
+      <td>A kitten reacts to three daily habits</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/pixel-plant.png"><img src="previews/pixel-plant.png" width="108" alt="A pixel sunflower in a pale blue ceramic pot after 12 days of reading"></a><br>
+        <strong><a href="widgets/pixel-plant.md">Pixel Plant</a></strong>
+        <br><br>
+      </td>
+      <td>Grow a sunflower by reading each day</td>
+      <td>Nothing</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td colspan="3" align="left">
+        <a name="sports-and-fitness"></a><strong>Sports &amp; Fitness</strong><br>
+        Practice a combination, log a session or check your personal bests. All six use manual entries.
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/boxing-combo-of-the-day.png"><img src="previews/boxing-combo-of-the-day.png" width="228" alt="Jab, cross, lead hook, cross. Two of three shadowboxing rounds checked."></a><br>
+        <strong><a href="widgets/boxing-combo-of-the-day.md">Boxing Combo of the Day</a></strong>
+        <br><br>
+      </td>
+      <td>Daily punch sequence with a three-round log</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/rowing-challenge.png"><img src="previews/rowing-challenge.png" width="228" alt="Three of four 500 m intervals logged, with a target split of 2 minutes 5 seconds per 500 m."></a><br>
+        <strong><a href="widgets/rowing-challenge.md">Rowing Challenge</a></strong>
+        <br><br>
+      </td>
+      <td>Interval progress and target split per 500 m</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/personal-records.png"><img src="previews/personal-records.png" width="228" alt="Personal bests for a 2 km row, a 5 km run and a 140 kg deadlift."></a><br>
+        <strong><a href="widgets/personal-records.md">Personal Records</a></strong>
+        <br><br>
+      </td>
+      <td>Fastest row, fastest run and heaviest lift</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/supplement-tracker.png"><img src="previews/supplement-tracker.png" width="228" alt="Daily log with Creatine and D3 + K2 checked and Beta-alanine open."></a><br>
+        <strong><a href="widgets/supplement-tracker.md">Supplement Tracker</a></strong>
+        <br><br>
+      </td>
+      <td>Daily checkmarks and times for your supplements</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/training-heatmap.png"><img src="previews/training-heatmap.png" width="228" alt="89 training sessions over 22 weeks, with muted cells for rest and brighter cells for two sessions."></a><br>
+        <strong><a href="widgets/training-heatmap.md">Training Heatmap</a></strong>
+        <br><br>
+      </td>
+      <td>Training sessions across 22 weeks</td>
+      <td>Nothing</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/rest-day-counter.png"><img src="previews/rest-day-counter.png" width="228" alt="Four days since training legs, two since back and one since chest."></a><br>
+        <strong><a href="widgets/rest-day-counter.md">Rest Day Counter</a></strong>
+        <br><br>
+      </td>
+      <td>Days since each muscle group was trained</td>
+      <td>Nothing</td>
     </tr>
   </tbody>
   <tbody>
@@ -590,6 +709,16 @@ Not sure where to start? Pick the row closest to your day.
       </td>
       <td>One design principle with a way to apply it</td>
       <td>Claude</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="previews/paper-espresso.png"><img src="previews/paper-espresso.png" width="228" alt="Attention Is All You Need by Vaswani and colleagues, with a three-sentence summary and arXiv link"></a><br>
+        <strong><a href="widgets/paper-espresso.md">Paper Espresso</a></strong>
+        <br><br>
+      </td>
+      <td>An arXiv paper in three sentences</td>
+      <td>Claude and arxiv.org</td>
     </tr>
   </tbody>
   <tbody>

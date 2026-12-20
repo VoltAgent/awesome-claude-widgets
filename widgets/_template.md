@@ -4,7 +4,7 @@ What it shows, in one short sentence.
 
 | | |
 | --- | --- |
-| Category | Work and Inbox / Live Data from the Web / Trackers / Tools and Reference / Daily Picks from Claude / Learning and Fun |
+| Category | Work and Inbox / Live Data from the Web / Trackers / Sports & Fitness / Tools and Reference / Daily Picks from Claude / Learning and Fun |
 | Uses | Nothing / Claude / <App> connector / Website: <domain> |
 | Suggested size | Small / Medium / Large / Extra large |
 | Scheduled task | No / Yes, <when> |
