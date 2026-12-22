@@ -408,6 +408,16 @@ Not sure where to start? Pick the row closest to your day.
       <td>Compare net star gains for two repos</td>
       <td>Website: api.github.com</td>
     </tr>
+    <tr>
+      <td align="center">
+        <br>
+        <a href="screenshots/daily-surprise-android.png"><img src="screenshots/daily-surprise-android.png" width="228" alt="Daily Surprise on December 22 with the task: Write a short text about what your perfect quiet day would look like"></a><br>
+        <strong><a href="widgets/daily-surprise.md">Daily Surprise</a></strong>
+        <br><br>
+      </td>
+      <td>One small positive surprise a day, English or German</td>
+      <td>Website: www.<wbr>dailysurprise.<wbr>net</td>
+    </tr>
   </tbody>
   <tbody>
     <tr>
